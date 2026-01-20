@@ -6,7 +6,6 @@
 
 I'm a senior data analyst transitioning into data engineering, passionate about transforming how we move, process, and scale data. I believe in building systems that make data accessible and actionable for everyone. Always learning, always building, and excited to contribute to the data engineering community! 🚀
 
-</div>
 
 ## Tech Stack
 
@@ -30,7 +29,7 @@ I'm a senior data analyst transitioning into data engineering, passionate about 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
+</div>
 </div>
 
 <!--
